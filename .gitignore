@@ -1,0 +1,65 @@
+# Python caches and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local virtual environments and build runtimes
+.venv/
+venv/
+env/
+.build-venv/
+.build-python/
+.build-tools/
+
+# PyInstaller and other build output
+/build/
+/dist/
+
+# Local configuration and secrets
+.[!.]*/
+!.github/
+!.github/**
+.env
+.env.*
+!.env.example
+!.env.template
+*.local
+*.local.*
+config.local.*
+settings.local.*
+/.aws/
+/.openai/
+/.secrets/
+/.credentials/
+*.pem
+*.key
+*.p12
+*.pfx
+*.p8
+*.p7b
+*.p7c
+*.crt
+*.cer
+*.jks
+*.keystore
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+*.mobileprovision
+secrets.*
+credentials.*
+appsettings.*.json
+*_credentials.json
+*_secrets.json
+
+# IDE and operating system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Internal development documentation and owner private files (not published)
+doc/
+/private/
